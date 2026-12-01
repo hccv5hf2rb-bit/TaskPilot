@@ -1,0 +1,384 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2B3D4972BA2438F8588BFB7A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CCA2A4EAA7F7D25F8498EDC /* Models.swift */; };
+		3201FA9D413A3A35D39979B3 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32FF1EE03DABEFB845BCEB9C /* HomeView.swift */; };
+		44A7C4861DC11BF43E058868 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9444D756424108DB90A64199 /* ContentView.swift */; };
+		4A8DBECE4B2FA02858890F3D /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92B45C5FCDE557BD847472B4 /* Components.swift */; };
+		4C43C0B2E96FE661FD58B4ED /* TeaRoomApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A4C3B6C9DC335F257CB18C2 /* TeaRoomApp.swift */; };
+		85A66C230069D620E9CD98A7 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AF755391B12E84033D0C25D /* Theme.swift */; };
+		85CBD3A1078F835CF4E4BB58 /* HabitsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4F80DA13E16A0F2C52D3420 /* HabitsView.swift */; };
+		8FF2196DAE6907D6B3313268 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28F20A32D883CA03BE5E3876 /* SettingsView.swift */; };
+		9112CADC10C10C77A5D37424 /* HAAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 567F42FDA77ADA71F91B5215 /* HAAPI.swift */; };
+		9CDAAFF13941DA46380211C1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 79F38D1712D8A4DB83FCB3C2 /* Assets.xcassets */; };
+		E6F4B4E39A6CF97F46CD48A3 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FC36BD9B5246816CE0EA2AE /* Store.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2277951F03D1608C54582AE1 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		28F20A32D883CA03BE5E3876 /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		32FF1EE03DABEFB845BCEB9C /* HomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		3A4C3B6C9DC335F257CB18C2 /* TeaRoomApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TeaRoomApp.swift; sourceTree = "<group>"; };
+		567F42FDA77ADA71F91B5215 /* HAAPI.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HAAPI.swift; sourceTree = "<group>"; };
+		6FC36BD9B5246816CE0EA2AE /* Store.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		79F38D1712D8A4DB83FCB3C2 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7CCA2A4EAA7F7D25F8498EDC /* Models.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		92B45C5FCDE557BD847472B4 /* Components.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		9444D756424108DB90A64199 /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9AF755391B12E84033D0C25D /* Theme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		CB7AEFA0DB9B0CEE88C6AD71 /* TeaRoom.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TeaRoom.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4F80DA13E16A0F2C52D3420 /* HabitsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HabitsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EE004BB285693EEB525D9C9C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		41BDAEF31E9E9B7559C6D99F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				EADB171FB42D62FBB81C9FE8 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		9DA812C9CB77D43BBF057252 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CB7AEFA0DB9B0CEE88C6AD71 /* TeaRoom.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AB32CBF3A9E9793A17C20C17 /* TeaRoom */ = {
+			isa = PBXGroup;
+			children = (
+				92B45C5FCDE557BD847472B4 /* Components.swift */,
+				9444D756424108DB90A64199 /* ContentView.swift */,
+				567F42FDA77ADA71F91B5215 /* HAAPI.swift */,
+				D4F80DA13E16A0F2C52D3420 /* HabitsView.swift */,
+				32FF1EE03DABEFB845BCEB9C /* HomeView.swift */,
+				7CCA2A4EAA7F7D25F8498EDC /* Models.swift */,
+				28F20A32D883CA03BE5E3876 /* SettingsView.swift */,
+				6FC36BD9B5246816CE0EA2AE /* Store.swift */,
+				3A4C3B6C9DC335F257CB18C2 /* TeaRoomApp.swift */,
+				9AF755391B12E84033D0C25D /* Theme.swift */,
+				2277951F03D1608C54582AE1 /* Info.plist */,
+				79F38D1712D8A4DB83FCB3C2 /* Assets.xcassets */,
+			);
+			name = TeaRoom;
+			path = TeaRoom;
+			sourceTree = "<group>";
+		};
+		C7105DB65988FE108645947D = {
+			isa = PBXGroup;
+			children = (
+				9DA812C9CB77D43BBF057252 /* Products */,
+				41BDAEF31E9E9B7559C6D99F /* Frameworks */,
+				AB32CBF3A9E9793A17C20C17 /* TeaRoom */,
+			);
+			sourceTree = "<group>";
+		};
+		EADB171FB42D62FBB81C9FE8 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5EB97593A0A7BEB115E0B1B7 /* TeaRoom */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E7C5F81C07D41DC7176D139B /* Build configuration list for PBXNativeTarget "TeaRoom" */;
+			buildPhases = (
+				E85E57FD0F012FBC8E95A46A /* Sources */,
+				EE004BB285693EEB525D9C9C /* Frameworks */,
+				611BFE57CD998C4E461B5DCC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TeaRoom;
+			productName = TeaRoom;
+			productReference = CB7AEFA0DB9B0CEE88C6AD71 /* TeaRoom.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		031F81D2D69078387AC478A2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = 39B068C99AEE82C0AF4FEFEE /* Build configuration list for PBXProject "TeaRoomApp" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				en,
+				Base,
+			);
+			mainGroup = C7105DB65988FE108645947D;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 9DA812C9CB77D43BBF057252 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5EB97593A0A7BEB115E0B1B7 /* TeaRoom */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		611BFE57CD998C4E461B5DCC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9CDAAFF13941DA46380211C1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E85E57FD0F012FBC8E95A46A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A8DBECE4B2FA02858890F3D /* Components.swift in Sources */,
+				44A7C4861DC11BF43E058868 /* ContentView.swift in Sources */,
+				9112CADC10C10C77A5D37424 /* HAAPI.swift in Sources */,
+				85CBD3A1078F835CF4E4BB58 /* HabitsView.swift in Sources */,
+				3201FA9D413A3A35D39979B3 /* HomeView.swift in Sources */,
+				2B3D4972BA2438F8588BFB7A /* Models.swift in Sources */,
+				8FF2196DAE6907D6B3313268 /* SettingsView.swift in Sources */,
+				E6F4B4E39A6CF97F46CD48A3 /* Store.swift in Sources */,
+				4C43C0B2E96FE661FD58B4ED /* TeaRoomApp.swift in Sources */,
+				85A66C230069D620E9CD98A7 /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		BE97288DAA38739088A43961 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TeaRoom/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.otter4980.chickpea4593;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		CECC4A87CFF2F5366EA5D4D4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DE18DFD2EF47F57B3090B291 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F12C6C27FE1940B8E98F10A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = TeaRoom/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.otter4980.chickpea4593;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		39B068C99AEE82C0AF4FEFEE /* Build configuration list for PBXProject "TeaRoomApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE18DFD2EF47F57B3090B291 /* Debug */,
+				CECC4A87CFF2F5366EA5D4D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E7C5F81C07D41DC7176D139B /* Build configuration list for PBXNativeTarget "TeaRoom" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F12C6C27FE1940B8E98F10A6 /* Release */,
+				BE97288DAA38739088A43961 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 031F81D2D69078387AC478A2 /* Project object */;
+}

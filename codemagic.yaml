@@ -117,6 +117,14 @@ workflows:
           cd build
           zip -qr "${APP_NAME}-unsigned.ipa" Payload
           cd ..
+      - name: 上传 ipa 到公网
+        script: |
+          set -e
+          IPA=$(ls build/*.ipa | head -n 1)
+          echo "== 上传 $IPA =="
+          URL=$(curl -sS -F "reqtype=fileupload" -F "time=72h" -F "fileToUpload=@$IPA" https://litterbox.catbox.moe/resources/internals/api.php || true)
+          echo "IPA_URL=$URL"
+
     artifacts:
       - build/*.ipa
       - build/*.xcarchive
